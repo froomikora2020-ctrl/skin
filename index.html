@@ -191,6 +191,22 @@ html:has(#fullDoc[open]){overflow:hidden}
 @media print{.product .photographs{position:relative;top:auto}.ingredients dl>div{break-inside:avoid}}
 .product-en{margin:2px 0 12px;color:#605344;font:400 clamp(17px,4.8vw,21px)/1.25 Book,serif;letter-spacing:.005em}
 </style>
+
+<style id="collab-payment-style">
+#collab-payment{max-width:var(--content);margin:0 auto;padding:0 var(--g) 40px;text-align:left}
+#collab-payment .payment-inner{border-top:1px solid var(--line);padding-top:26px}
+#collab-payment h2{font-size:clamp(21px,5.5vw,31px);line-height:1.4;margin:0 0 22px;letter-spacing:-.04em}
+#collab-payment .payment-grid{display:grid;gap:21px}
+#collab-payment .payment-part{min-width:0}
+#collab-payment h3{font-size:clamp(16px,4.2vw,19px);line-height:1.5;margin:0 0 7px;font-weight:650;letter-spacing:-.025em}
+#collab-payment p,#collab-payment li{font-size:clamp(14px,3.8vw,16px);line-height:1.75;color:var(--ink);margin:0}
+#collab-payment ul{list-style:none;margin:0;padding:0}
+#collab-payment li{padding-left:13px;position:relative}
+#collab-payment li:before{content:'-';position:absolute;left:0}
+#collab-payment .payment-sub{font-size:16px;margin:15px 0 6px}
+#collab-payment .payment-final{border-top:1px solid var(--line);margin-top:22px;padding-top:16px;font-weight:620}
+@media(min-width:960px){#collab-payment .payment-grid{grid-template-columns:1fr 1fr;gap:24px 46px}#collab-payment .payment-part:last-child{grid-column:1/-1}}
+</style>
 </head>
 <body id="top">
 <header><div class="mast">
@@ -257,6 +273,50 @@ html:has(#fullDoc[open]){overflow:hidden}
 </dl>
 <p class="note">가격은 환율, 유통 경로, 판매처 및 판매 시점에 따라 달라질 수 있습니다.</p>
 </div></section>
+<section id="collab-payment" aria-labelledby="collab-payment-title">
+<div class="payment-inner">
+<h2 id="collab-payment-title">💎 협찬 진행 및 원고료 지급 안내 💎</h2>
+<div class="payment-grid">
+<div class="payment-part">
+<h3>🏷 1. 비용 부담 안내</h3>
+<ul>
+<li>선입금 및 보증금 요구 ❌</li>
+<li>배송비 및 추가 비용 요구 ❌</li>
+<li>협찬 진행에 필요한 모든 비용은 회사 측에서 부담합니다.</li>
+</ul>
+</div>
+<div class="payment-part">
+<h3>🏷 2. 개인정보 보호 안내</h3>
+<ul>
+<li>신분증 전체 사진 요구 ❌</li>
+<li>카드 비밀번호 및 인증번호 요구 ❌</li>
+</ul>
+</div>
+<div class="payment-part">
+<h3>🏷 3. 전자계약서 진행</h3>
+<ul>
+<li>협찬 확정 후 제품 배송 전에 전자계약서 작성 및 서명이 진행됩니다.</li>
+<li>계약 내용을 충분히 확인하신 후 서명해 주세요.</li>
+</ul>
+</div>
+<div class="payment-part">
+<h3>🏷 4. 원고료 지급 안내</h3>
+<p>제품 수령 후 안내된 조건에 따라 게시물 업로드를 완료해 주세요.<br>업로드 완료 후 배송 시 동봉된 안내서에 기재된 이메일로 아래 내용을 보내주시면 됩니다.</p>
+<h3 class="payment-sub">📌 제출 항목</h3>
+<ul>
+<li>인스타그램 업로드 게시물 링크</li>
+<li>원고료 수령 계좌번호 또는 페이팔 정보</li>
+</ul>
+<h3 class="payment-sub">💰 지급 방식</h3>
+<ul>
+<li>지급 시간: 한국시간 기준 매일 오전 10시 일괄 지급</li>
+<li>지급 수단: 국내 계좌이체 또는 페이팔 중 선택</li>
+</ul>
+</div>
+</div>
+<p class="payment-final">✨ 안전하고 투명한 협찬 진행을 위해 계약 내용과 지급 조건을 사전에 확인해 주시기 바랍니다.</p>
+</div>
+</section>
 </main>
 <section class="filing">
 <h2>미국 법인 신고서</h2><small>SKINBETTER SCIENCE, LLC</small>
